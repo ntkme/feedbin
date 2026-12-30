@@ -1,4 +1,4 @@
-FROM docker.io/library/ruby:4.0.9
+FROM docker.io/library/ruby:4.1.0
 
 COPY vendor/github.com /opt
 
